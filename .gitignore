@@ -1,0 +1,4 @@
+*.env
+draw.io-28.2.7-windows/*
+.venv
+*.zip

@@ -1,0 +1,5 @@
+# requirements.txt
+# Python dependencies required for the Draw.io to Markdown automation script.
+
+google-genai
+python-dotenv
